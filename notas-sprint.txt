@@ -1,0 +1,3 @@
+Pendencias da sprint:
+- Definir regra de tamanho do anexo
+- Revisar mensagens de validacao
